@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430">
+  <rect x="0" y="0" width="860" height="430" fill="#FAF7F0" rx="14"/>
+
+  <rect x="40" y="64" width="230" height="92" rx="12" fill="#FFFFFF" stroke="#E3DDD0" stroke-width="1"/>
+  <text x="58" y="94" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#2A2A2A">凡人家族</text>
+  <text x="58" y="118" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">商户 / 农户，三代供不出一个灵根</text>
+  <text x="58" y="138" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#B4442E">起点：祠堂前立誓</text>
+
+  <polyline points="272,110 300,110" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+  <polyline points="294,104 302,110 294,116" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+
+  <rect x="304" y="64" width="230" height="92" rx="12" fill="#FDF3EF" stroke="#B4442E" stroke-width="1.6"/>
+  <text x="322" y="94" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#B4442E">觉醒 · 多子多福</text>
+  <text x="322" y="118" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">生子得福缘，福缘买天赋</text>
+  <text x="322" y="138" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#2A2A2A">家族唯一的金手指</text>
+
+  <polyline points="536,110 564,110" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+  <polyline points="558,104 566,110 558,116" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+
+  <rect x="568" y="64" width="230" height="92" rx="12" fill="#FFFFFF" stroke="#E3DDD0" stroke-width="1"/>
+  <text x="586" y="94" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#2A2A2A">生养子嗣</text>
+  <text x="586" y="118" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">天资随机，靠数量撞概率</text>
+  <text x="586" y="138" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#5C7A6B">多子多福：同代 3 人以上加成</text>
+
+  <polyline points="683,160 683,196" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+  <polyline points="677,190 683,198 689,190" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+
+  <rect x="568" y="202" width="230" height="92" rx="12" fill="#FFFFFF" stroke="#E3DDD0" stroke-width="1"/>
+  <text x="586" y="232" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#2A2A2A">择偶联姻</text>
+  <text x="586" y="256" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">对方体质可遗传，8%—35% 不等</text>
+  <text x="586" y="276" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#B4442E">双体质融合：复合血脉</text>
+
+  <polyline points="566,248 536,248" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+  <polyline points="542,242 534,248 542,254" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+
+  <rect x="304" y="202" width="230" height="92" rx="12" fill="#FFFFFF" stroke="#E3DDD0" stroke-width="1"/>
+  <text x="322" y="232" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#2A2A2A">修行 · 云游 · 宗门</text>
+  <text x="322" y="256" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">境界决定寿元，寿元决定能陪几代</text>
+  <text x="322" y="276" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#5C7A6B">外出历练找道侣，族中升长老</text>
+
+  <polyline points="302,248 272,248" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+  <polyline points="278,242 270,248 278,254" fill="none" stroke="#C0B8A8" stroke-width="1.6"/>
+
+  <rect x="40" y="202" width="230" height="92" rx="12" fill="#FFFFFF" stroke="#E3DDD0" stroke-width="1"/>
+  <text x="58" y="232" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#2A2A2A">产业 · 传位</text>
+  <text x="58" y="256" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">米铺 → 药材铺 → 丹药铺 → 法器坊</text>
+  <text x="58" y="276" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#B4442E">家主身故，交给下一代接着修</text>
+
+  <polyline points="155,200 155,164" fill="none" stroke="#B4442E" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <polyline points="149,172 155,162 161,172" fill="none" stroke="#B4442E" stroke-width="1.6"/>
+
+  <text x="430" y="360" font-family="Noto Sans SC, sans-serif" font-size="12" fill="#9A9384" text-anchor="middle">一圈约 40 分钟 · 15 代 · 每代 8 次主动决策</text>
+  <text x="430" y="386" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#C0B8A8" text-anchor="middle">红色虚线为代际跳转：玩家换了人，家族没有断</text>
+</svg>

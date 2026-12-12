@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 812" width="375" height="812">
+  <defs>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="375" height="812" rx="22" fill="#FAF7F0"/>
+  <text x="20" y="66" font-family="Noto Sans SC, sans-serif" font-size="18" fill="#2A2A2A">议亲</text>
+  <text x="355" y="66" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384" text-anchor="end">今年还有 2 次</text>
+
+  <rect x="16" y="88" width="343" height="330" rx="16" fill="#FFFFFF" filter="url(#soft)"/>
+  <circle cx="64" cy="146" r="32" fill="#E7EFE9"/>
+  <text x="64" y="153" font-family="Noto Sans SC, sans-serif" font-size="14" fill="#5C7A6B" text-anchor="middle">晚晴</text>
+  <text x="112" y="132" font-family="Noto Sans SC, sans-serif" font-size="17" fill="#2A2A2A">苏晚晴</text>
+  <text x="112" y="154" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">药王谷 · 外门弟子</text>
+  <rect x="112" y="166" width="62" height="20" rx="10" fill="#F3E3DE"/>
+  <text x="143" y="180" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#B4442E" text-anchor="middle">药灵体</text>
+  <rect x="180" y="166" width="56" height="20" rx="10" fill="#E7EFE9"/>
+  <text x="208" y="180" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#5C7A6B" text-anchor="middle">双灵根</text>
+
+  <line x1="32" y1="202" x2="343" y2="202" stroke="#EFE9DC" stroke-width="1"/>
+  <text x="32" y="226" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">天资</text>
+  <text x="120" y="226" font-family="Noto Sans SC, sans-serif" font-size="13" fill="#2A2A2A">71</text>
+  <text x="32" y="252" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">血脉浓度</text>
+  <text x="120" y="252" font-family="Noto Sans SC, sans-serif" font-size="13" fill="#2A2A2A">58%</text>
+  <text x="32" y="278" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">灵根</text>
+  <text x="120" y="278" font-family="Noto Sans SC, sans-serif" font-size="13" fill="#2A2A2A">木 · 水</text>
+  <text x="32" y="304" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">性情</text>
+  <text x="120" y="304" font-family="Noto Sans SC, sans-serif" font-size="13" fill="#2A2A2A">温谨 · 重情</text>
+
+  <rect x="32" y="320" width="311" height="82" rx="10" fill="#FBF6EC"/>
+  <text x="46" y="342" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#B4442E">血脉传承预测</text>
+  <text x="46" y="364" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#2A2A2A">子女 30% 继承「药灵体」</text>
+  <text x="46" y="384" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#2A2A2A">与家主三灵根结合，木灵根概率 +18%</text>
+  <text x="46" y="400" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#9A9384">双方体质不同，子女 5% 概率融合为复合体质</text>
+
+  <rect x="16" y="432" width="343" height="56" rx="12" fill="#FFFFFF"/>
+  <text x="32" y="456" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">聘礼</text>
+  <text x="32" y="476" font-family="Noto Sans SC, sans-serif" font-size="13" fill="#2A2A2A">600 灵石 · 声望 −5</text>
+  <text x="343" y="466" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#B4442E" text-anchor="end">可议价</text>
+
+  <rect x="16" y="504" width="220" height="50" rx="25" fill="#B4442E"/>
+  <text x="126" y="535" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="middle">提亲</text>
+  <rect x="248" y="504" width="111" height="50" rx="25" fill="#FFFFFF" stroke="#E3DDD0" stroke-width="1"/>
+  <text x="303" y="535" font-family="Noto Sans SC, sans-serif" font-size="15" fill="#9A9384" text-anchor="middle">婉拒</text>
+
+  <text x="20" y="592" font-family="Noto Sans SC, sans-serif" font-size="11" fill="#9A9384">其他候选</text>
+  <rect x="16" y="606" width="166" height="110" rx="14" fill="#FFFFFF"/>
+  <circle cx="46" cy="636" r="18" fill="#EFE7D8"/>
+  <text x="46" y="641" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#8A7A5E" text-anchor="middle">柳</text>
+  <text x="74" y="632" font-family="Noto Sans SC, sans-serif" font-size="12" fill="#2A2A2A">柳三娘</text>
+  <text x="74" y="648" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#9A9384">米商之女</text>
+  <text x="30" y="678" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#9A9384">体质 无 · 血脉 0%</text>
+  <text x="30" y="698" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#5C7A6B">聘礼 80 灵石</text>
+
+  <rect x="193" y="606" width="166" height="110" rx="14" fill="#FFFFFF"/>
+  <circle cx="223" cy="636" r="18" fill="#E7EFE9"/>
+  <text x="223" y="641" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#5C7A6B" text-anchor="middle">沈</text>
+  <text x="251" y="632" font-family="Noto Sans SC, sans-serif" font-size="12" fill="#2A2A2A">沈青萝</text>
+  <text x="251" y="648" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#9A9384">散修 · 筑基</text>
+  <text x="207" y="678" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#9A9384">体质 武体 · 血脉 41%</text>
+  <text x="207" y="698" font-family="Noto Sans SC, sans-serif" font-size="10" fill="#5C7A6B">聘礼 180 灵石</text>
+
+  <rect x="0" y="756" width="375" height="56" fill="#FFFFFF"/>
+  <line x1="0" y1="756" x2="375" y2="756" stroke="#E3DDD0" stroke-width="1"/>
+  <text x="47" y="790" font-family="Noto Sans SC, sans-serif" font-size="9" fill="#9A9384" text-anchor="middle">家</text>
+  <text x="122" y="790" font-family="Noto Sans SC, sans-serif" font-size="9" fill="#9A9384" text-anchor="middle">人</text>
+  <text x="187" y="790" font-family="Noto Sans SC, sans-serif" font-size="9" fill="#B4442E" text-anchor="middle">缘</text>
+  <text x="259" y="790" font-family="Noto Sans SC, sans-serif" font-size="9" fill="#9A9384" text-anchor="middle">游</text>
+  <text x="329" y="790" font-family="Noto Sans SC, sans-serif" font-size="9" fill="#9A9384" text-anchor="middle">事</text>
+  <circle cx="187" cy="778" r="6" fill="none" stroke="#B4442E" stroke-width="1.6"/>
+  <circle cx="187" cy="778" r="2.5" fill="#B4442E"/>
+</svg>
