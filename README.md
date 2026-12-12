@@ -1,4 +1,118 @@
+# Bloodline Saga
+
+**English** | [简体中文](#简体中文)
+
+A **cultivation-family management sim**. You play the patriarch of the Chen family, starting as a modest farming and trading household in Linxi County, Jiangnan. Marry well, raise heirs, break through realms, run businesses, and win over the six local factions — until the bloodline ascends, dies out, or is reborn through reincarnation.
+
+The game is a **single file**: `prototype/index.html` contains all HTML, CSS, and JavaScript. No build step, no dependencies, no external assets. Open it in a browser and play.
+
+- **Platform**: designed for mobile portrait (content is capped at 430px), fully playable on desktop
+- **Visual style**: Chinese ink-wash aesthetic — rice-paper background, serif headings, cinnabar seal, bamboo-green and gold accents
+
+## Quick Start
+
+**Play locally**
+
+Open `prototype/index.html` in any modern browser.
+
+**Deploy to a server**
+
+Upload `prototype/index.html` to the root of any static site. Nginx example:
+
+```nginx
+server {
+    listen 80;
+    server_name your.domain.com;
+    root /www/wwwroot/game/prototype;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    # Block access to dotfiles (e.g. .git)
+    location ~ /\. {
+        deny all;
+    }
+}
+```
+
+Add a `listen 443 ssl;` block with any certificate (self-signed is fine) if you need HTTPS.
+
+## Gameplay
+
+Five tabs at the bottom: **Home · Clan · Map · Estate · Path**.
+
+| Tab | Contents |
+|---|---|
+| Home | Patriarch status, clan prestige, fortune events, advance one year / fast-forward five, recent events, save data, reincarnation hall, achievements |
+| Clan | Ancestral treasure, mentorship, clan history, world chronicle, branch families, retainers on assignment, heir, family precepts, guest cultivators, auto-marriage, family tree |
+| Map | Regional map, feud ledger, fame ranking, six factions, spirit-vein strongholds, auction house, secret realms |
+| Estate | Yearly income breakdown, bank (deposit / lend / borrow), county office, spirit fields, twelve industries, ancestral hall and furnishings, mechanical puppets |
+| Path | Cave estate, aptitude and bottlenecks, sect and rank, sect missions, grand tournament, sparring stage, seclusion, cultivation tower, heavenly tribulation, techniques, artifact vault, divine abilities, formations, clan school, alchemy, talismans, spirit beasts, dungeon, wandering |
+
+### Core Systems
+
+- **Bloodline inheritance** — Physique, spiritual root, talent, and blood purity are inherited by children. Marriage is the single most important decision in the game. 14 physiques, 5 spiritual-root tiers.
+- **Realm progression** — Qi Refining (9 levels) → Foundation → Golden Core → Nascent Soul → Spirit Transformation → Void Refining → Body Integration → Mahayana → Tribulation. 31 stages total, with aptitude bottlenecks at each major realm.
+- **Dual cultivation** — +25% base speed with a spouse, +15% more when mentoring a lower-realm partner, +10% for a different spiritual root.
+- **Cave estate** — Open a spirit-vein cave for flat cultivation gain, breakthrough bonus, and yearly herbs. Upgradable to level 10.
+- **Bank** — 6% annual interest on deposits, 1.35× return on three-year loans, 1.75× repayment on five-year borrowing (defaulting seizes assets and costs reputation).
+- **Reincarnation** — Each finished life yields karma, spendable on 6 permanent upgrades that carry into the next life.
+- **Achievements** — 21 achievements, each grants karma and persists across lives.
+- **Ancestral treasure** — A six-tier ancestral sword granting breakthrough protection, inheritance guardianship, and deterrence.
+- **Feuds** — Angering a faction invites retaliation; settle it by apology or by force.
+- **Mentorship** — Youths can be apprenticed along five specializations: martial, literary, alchemy, artifact, or formation.
+- **Fame ranking** — Ranked against six factions by a composite of reputation, ascensions, realms, lineage, industry, and population; the top three pay yearly tribute.
+- **Sect system** — Join a sect, climb ranks, take missions, compete in tournaments, spar, and trade contribution for techniques and offices.
+- **Faction diplomacy** — Six factions with favor scores; gift, trade, marry, send brides, or storm their gates. Also spirit-vein strongholds, auctions, and secret realms.
+
+### Save Data
+
+- Progress is stored in the browser via `localStorage` (key `xuemail_v1`); cross-life progress uses `xuemail_meta_v1`.
+- Clearing cache or switching devices loses progress. Use **export save code** on the Home tab (plain ASCII, easy to copy) or download a save file, then import it on another device.
+
+## Project Structure
+
+```
+.
+├── prototype/
+│   └── index.html          # The game (single file, all logic and styles inline)
+├── assets/
+│   └── ui/                 # SVG UI artwork
+│       ├── ui_main.svg
+│       ├── ui_marry.svg
+│       ├── ui_travel.svg
+│       ├── ui_tree.svg
+│       └── loop.svg
+├── docs/
+│   ├── 血脉长歌策划案-v0.1.md
+│   └── 血脉长歌策划案-v0.2.xml
+├── LICENSE
+└── README.md
+```
+
+## Development
+
+Everything lives in `prototype/index.html`:
+
+- **Styles** — the `<style>` block in `<head>`, driven by CSS variables (`--paper` rice paper, `--ink` ink, `--accent` cinnabar, `--green` bamboo, `--gold`).
+- **Logic** — the `<script>` block. Data tables (physiques, roots, techniques, pills, artifacts, etc.) are defined near the top. Page renderers are `viewHome / viewPeople / viewMap / viewInd / viewDao`, all mounted into `#app` by `render()`.
+- **Navigation** — `S.tab` is one of `home / people / map / ind / dao`; the bottom nav is produced by `viewNav()`.
+
+Since it is a single file, just save and refresh — no compile or bundle step.
+
+## License
+
+See [LICENSE](LICENSE).
+
+---
+
+<a id="简体中文"></a>
+
 # 血脉长歌
+
+[English](#bloodline-saga) | **简体中文**
 
 一款**修仙家族经营模拟**游戏。你是陈家的一名家主，带着一族人从江南临溪县的农商之家起步，靠开枝散叶、修炼突破、经营产业、结交势力，一步步把血脉传下去，直到飞升、断绝、或轮回重修。
 
@@ -35,7 +149,7 @@ server {
 }
 ```
 
-需要 HTTPS 时用任意证书（自签名也可）监听 443 即可。
+需要 HTTPS 时加一段 `listen 443 ssl;`，证书用任意（自签名也可）即可。
 
 ## 玩法概览
 
